@@ -1,0 +1,13 @@
+{
+  "name": "railway-workshop-gate-pass-cloud",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Cloud web app for printing Indian Railway workshop gate passes.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
